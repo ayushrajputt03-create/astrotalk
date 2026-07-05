@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Astrotalk Clone App – Cost Estimation Document</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f4f6fb;
+    color: #1f2937;
+    line-height: 1.55;
+    padding: 30px 20px;
+  }
+  .wrap { max-width: 1050px; margin: 0 auto; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 25px rgba(0,0,0,.08); }
+  header {
+    background: linear-gradient(135deg,#5b21b6 0%,#9333ea 55%,#f59e0b 100%);
+    color: #fff; padding: 40px 40px 30px;
+  }
+  header h1 { font-size: 30px; margin-bottom: 6px; letter-spacing:.3px; }
+  header p { opacity: .92; font-size: 15px; }
+  header .badge { display:inline-block; background: rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); padding: 4px 12px; border-radius: 20px; font-size: 12px; margin-top: 14px; }
+  section { padding: 28px 40px; border-bottom: 1px solid #eee; }
+  h2 { font-size: 20px; color: #5b21b6; margin-bottom: 14px; border-left: 4px solid #f59e0b; padding-left: 10px; }
+  h3 { font-size: 15px; color: #374151; margin: 14px 0 8px; }
+  p, li { font-size: 14px; }
+  ul { padding-left: 22px; margin: 6px 0 8px; }
+  table {
+    width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05); border-radius: 8px; overflow: hidden;
+  }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #eef1f5; vertical-align: top; }
+  th { background: #f3e8ff; color: #4c1d95; font-weight: 600; }
+  tr:nth-child(even) td { background: #fafafa; }
+  .cost { font-weight: 600; color: #059669; white-space: nowrap; }
+  .cost-red { color: #dc2626; font-weight: 600; }
+  .total-row td { background: #fef3c7 !important; font-weight: 700; font-size: 14.5px; color: #92400e; }
+  .grand td { background: #5b21b6 !important; color:#fff !important; font-size: 15px; font-weight: 700; }
+  .pill { display:inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .pill.b { background:#dbeafe; color:#1e40af; }
+  .pill.g { background:#dcfce7; color:#166534; }
+  .pill.y { background:#fef3c7; color:#92400e; }
+  .grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 12px; }
+  .card { background: #f9fafb; border:1px solid #e5e7eb; border-radius: 10px; padding: 14px; }
+  .card h4 { color:#5b21b6; font-size: 14px; margin-bottom: 6px; }
+  .card .num { font-size: 20px; font-weight: 700; color:#059669; }
+  .note { background:#fef3c7; border-left:4px solid #f59e0b; padding:12px 14px; border-radius: 6px; margin-top:14px; font-size: 13.5px; }
+  footer { padding: 20px 40px; text-align: center; font-size: 12.5px; color: #6b7280; background: #f9fafb; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🔮 Astrotalk Clone App – Cost Estimation</h1>
+  <p>Complete Module-wise Development Cost Breakdown (India Rates, 2026)</p>
+  <span class="badge">Prepared on: 02 July 2026</span>
+</header>
+
+<!-- 1. PROJECT OVERVIEW -->
+<section>
+  <h2>1. Project Overview</h2>
+  <p>Astrotalk jaisa app banane ke liye 3 apps + 1 web panel develop karne padte hain:</p>
+  <ul>
+    <li><b>User App</b> (Android + iOS) – Consult astrologer, chat, call, video call, kundli, horoscope</li>
+    <li><b>Astrologer App</b> (Android + iOS) – Consultation manage, earnings, availability</li>
+    <li><b>Admin Panel</b> (Web) – User/astrologer manage, payments, reports</li>
+    <li><b>Website</b> (optional) – Blog, SEO, booking</li>
+  </ul>
+  <div class="grid">
+    <div class="card"><h4>Total Timeline</h4><div class="num">4–6 Months</div></div>
+    <div class="card"><h4>Team Size</h4><div class="num">8–10 People</div></div>
+    <div class="card"><h4>Tech Stack</h4><div class="num">Flutter + Node.js</div></div>
+  </div>
+</section>
+
+<!-- 2. DEVELOPMENT MODULES COST -->
+<section>
+  <h2>2. Module-wise Development Cost</h2>
+
+  <h3>🔸 A. UI/UX Design</h3>
+  <table>
+    <tr><th>Item</th><th>Description</th><th>Hours</th><th>Cost (INR)</th></tr>
+    <tr><td>Wireframing</td><td>Low-fi screens for all 3 apps</td><td>40</td><td class="cost">₹20,000</td></tr>
+    <tr><td>UI Design (User App)</td><td>~35 screens, Figma design</td><td>80</td><td class="cost">₹60,000</td></tr>
+    <tr><td>UI Design (Astrologer App)</td><td>~20 screens</td><td>50</td><td class="cost">₹35,000</td></tr>
+    <tr><td>Admin Panel UI</td><td>~15 dashboards</td><td>40</td><td class="cost">₹25,000</td></tr>
+    <tr><td>Prototyping + Revisions</td><td>Interactive prototype</td><td>25</td><td class="cost">₹15,000</td></tr>
+    <tr class="total-row"><td colspan="3">Design Subtotal</td><td>₹1,55,000</td></tr>
+  </table>
+
+  <h3>🔸 B. Frontend Development (User App – Flutter)</h3>
+  <table>
+    <tr><th>Feature</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Splash + Onboarding + Login/OTP</td><td>Firebase Auth / MSG91</td><td class="cost">₹18,000</td></tr>
+    <tr><td>Home + Astrologer Listing</td><td>Filters, categories, search</td><td class="cost">₹35,000</td></tr>
+    <tr><td>Astrologer Profile</td><td>Reviews, ratings, availability</td><td class="cost">₹22,000</td></tr>
+    <tr><td>Chat Module</td><td>Real-time chat (Socket.io / Firebase)</td><td class="cost">₹55,000</td></tr>
+    <tr><td>Voice Call Module</td><td>Agora / Twilio integration</td><td class="cost">₹50,000</td></tr>
+    <tr><td>Video Call Module</td><td>Agora SDK</td><td class="cost">₹55,000</td></tr>
+    <tr><td>Wallet + Recharge</td><td>Razorpay/Paytm integration</td><td class="cost">₹40,000</td></tr>
+    <tr><td>Kundli / Horoscope</td><td>Third-party API (Prokerala/AstroAPI)</td><td class="cost">₹45,000</td></tr>
+    <tr><td>Notifications (FCM)</td><td>Push + in-app</td><td class="cost">₹15,000</td></tr>
+    <tr><td>Profile, History, Support</td><td>Standard modules</td><td class="cost">₹25,000</td></tr>
+    <tr class="total-row"><td colspan="2">User App Subtotal</td><td>₹3,60,000</td></tr>
+  </table>
+
+  <h3>🔸 C. Astrologer App (Flutter)</h3>
+  <table>
+    <tr><th>Feature</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Registration + KYC</td><td>Document upload, verification</td><td class="cost">₹25,000</td></tr>
+    <tr><td>Availability Toggle (Online/Offline)</td><td>Live status</td><td class="cost">₹15,000</td></tr>
+    <tr><td>Chat / Call / Video Handling</td><td>Accept/reject requests</td><td class="cost">₹50,000</td></tr>
+    <tr><td>Earnings Dashboard</td><td>Daily/weekly reports</td><td class="cost">₹22,000</td></tr>
+    <tr><td>Payout Request</td><td>Bank/UPI details</td><td class="cost">₹18,000</td></tr>
+    <tr><td>Reviews & Ratings View</td><td>-</td><td class="cost">₹10,000</td></tr>
+    <tr class="total-row"><td colspan="2">Astrologer App Subtotal</td><td>₹1,40,000</td></tr>
+  </table>
+
+  <h3>🔸 D. Backend / API Development (Node.js + MongoDB)</h3>
+  <table>
+    <tr><th>Module</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Auth + User Management APIs</td><td>JWT, OTP</td><td class="cost">₹25,000</td></tr>
+    <tr><td>Astrologer Management APIs</td><td>Onboarding, verification</td><td class="cost">₹22,000</td></tr>
+    <tr><td>Chat/Call Backend</td><td>Socket server, session tracking</td><td class="cost">₹60,000</td></tr>
+    <tr><td>Wallet + Transaction Engine</td><td>Deduction per minute logic</td><td class="cost">₹45,000</td></tr>
+    <tr><td>Payment Gateway Integration</td><td>Razorpay/Paytm/UPI</td><td class="cost">₹20,000</td></tr>
+    <tr><td>Notification Service</td><td>FCM + SMS + Email</td><td class="cost">₹15,000</td></tr>
+    <tr><td>Database Design + Optimization</td><td>MongoDB schemas</td><td class="cost">₹20,000</td></tr>
+    <tr><td>Third-party APIs (Kundli, etc.)</td><td>Integration layer</td><td class="cost">₹18,000</td></tr>
+    <tr class="total-row"><td colspan="2">Backend Subtotal</td><td>₹2,25,000</td></tr>
+  </table>
+
+  <h3>🔸 E. Admin Panel (React.js)</h3>
+  <table>
+    <tr><th>Module</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Dashboard + Analytics</td><td>Graphs, KPIs</td><td class="cost">₹30,000</td></tr>
+    <tr><td>User Management</td><td>Block/Unblock, view</td><td class="cost">₹20,000</td></tr>
+    <tr><td>Astrologer Management</td><td>Approve, commission set</td><td class="cost">₹25,000</td></tr>
+    <tr><td>Transaction / Wallet Reports</td><td>Filters, export</td><td class="cost">₹22,000</td></tr>
+    <tr><td>Consultation History</td><td>Logs, recordings</td><td class="cost">₹18,000</td></tr>
+    <tr><td>Push Notification Sender</td><td>Broadcast panel</td><td class="cost">₹10,000</td></tr>
+    <tr><td>CMS (Blog / Content)</td><td>Blog, banners</td><td class="cost">₹15,000</td></tr>
+    <tr class="total-row"><td colspan="2">Admin Panel Subtotal</td><td>₹1,40,000</td></tr>
+  </table>
+
+  <h3>🔸 F. Testing & QA</h3>
+  <table>
+    <tr><th>Type</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Manual Testing</td><td>All modules, devices</td><td class="cost">₹40,000</td></tr>
+    <tr><td>Automation (Basic)</td><td>API testing</td><td class="cost">₹20,000</td></tr>
+    <tr><td>Bug Fixing Buffer</td><td>-</td><td class="cost">₹25,000</td></tr>
+    <tr class="total-row"><td colspan="2">Testing Subtotal</td><td>₹85,000</td></tr>
+  </table>
+
+  <h3>🔸 G. Deployment & DevOps</h3>
+  <table>
+    <tr><th>Item</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Play Store + App Store Setup</td><td>Both apps × 2</td><td class="cost">₹15,000</td></tr>
+    <tr><td>AWS/DigitalOcean Setup</td><td>Server config, CI/CD</td><td class="cost">₹20,000</td></tr>
+    <tr><td>SSL, Domain, CDN</td><td>Setup only</td><td class="cost">₹8,000</td></tr>
+    <tr class="total-row"><td colspan="2">Deployment Subtotal</td><td>₹43,000</td></tr>
+  </table>
+</section>
+
+<!-- 3. GRAND TOTAL DEVELOPMENT -->
+<section>
+  <h2>3. Total Development Cost Summary</h2>
+  <table>
+    <tr><th>Category</th><th>Cost (INR)</th></tr>
+    <tr><td>A. UI/UX Design</td><td class="cost">₹1,55,000</td></tr>
+    <tr><td>B. User App Development</td><td class="cost">₹3,60,000</td></tr>
+    <tr><td>C. Astrologer App Development</td><td class="cost">₹1,40,000</td></tr>
+    <tr><td>D. Backend + APIs</td><td class="cost">₹2,25,000</td></tr>
+    <tr><td>E. Admin Panel</td><td class="cost">₹1,40,000</td></tr>
+    <tr><td>F. Testing & QA</td><td class="cost">₹85,000</td></tr>
+    <tr><td>G. Deployment & DevOps</td><td class="cost">₹43,000</td></tr>
+    <tr class="grand"><td>💰 GRAND TOTAL (One-time Development)</td><td>₹11,48,000 (~$13,800)</td></tr>
+  </table>
+  <div class="note">
+    <b>Note:</b> Ye estimate <b>India-based mid-level agency / freelance team</b> ke hisaab se hai. 
+    Costs vary karti hain: <span class="pill b">Freelancer: ₹6–8 Lakh</span>
+    <span class="pill g">Mid Agency: ₹10–15 Lakh</span>
+    <span class="pill y">Top Agency: ₹20–35 Lakh</span>
+  </div>
+</section>
+
+<!-- 4. THIRD PARTY / RECURRING -->
+<section>
+  <h2>4. Third-Party Services (Recurring Monthly Cost)</h2>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Cost (Approx / month)</th></tr>
+    <tr><td>AWS / DigitalOcean Server</td><td>Backend hosting (2 vCPU, 4GB)</td><td class="cost-red">₹4,000 – ₹8,000</td></tr>
+    <tr><td>MongoDB Atlas</td><td>Database</td><td class="cost-red">₹2,500 – ₹5,000</td></tr>
+    <tr><td>Agora.io / Twilio</td><td>Voice + Video calling (pay-per-min)</td><td class="cost-red">₹8,000 – ₹40,000+</td></tr>
+    <tr><td>Firebase (Chat + Push)</td><td>Real-time chat, notifications</td><td class="cost-red">₹2,000 – ₹10,000</td></tr>
+    <tr><td>SMS Gateway (MSG91/Twilio)</td><td>OTP, alerts (₹0.15–0.25/SMS)</td><td class="cost-red">₹3,000 – ₹15,000</td></tr>
+    <tr><td>Razorpay / Paytm</td><td>2% transaction fee</td><td class="cost-red">Variable</td></tr>
+    <tr><td>Kundli / Astrology API</td><td>Prokerala / AstroAPI</td><td class="cost-red">₹2,500 – ₹8,000</td></tr>
+    <tr><td>Domain + SSL</td><td>Yearly</td><td class="cost-red">₹1,500/year</td></tr>
+    <tr><td>Google Play Console (one-time)</td><td>Publishing</td><td class="cost-red">₹2,000 (once)</td></tr>
+    <tr><td>Apple Developer Account</td><td>Yearly</td><td class="cost-red">₹8,500/year</td></tr>
+    <tr class="total-row"><td colspan="2">Estimated Monthly Recurring</td><td>₹25,000 – ₹90,000</td></tr>
+  </table>
+</section>
+
+<!-- 5. MAINTENANCE -->
+<section>
+  <h2>5. Post-Launch Maintenance & Support</h2>
+  <table>
+    <tr><th>Service</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Bug Fixes & Updates</td><td>First 3 months free (usually)</td><td class="cost">Free / Included</td></tr>
+    <tr><td>AMC (Annual Maintenance)</td><td>15–20% of dev cost/year</td><td class="cost">₹1.5 – ₹2.5 Lakh/year</td></tr>
+    <tr><td>Feature Enhancements</td><td>Per module basis</td><td class="cost">₹15,000 – ₹50,000</td></tr>
+    <tr><td>OS Version Updates</td><td>iOS/Android compatibility</td><td class="cost">₹20,000/year</td></tr>
+  </table>
+</section>
+
+<!-- 6. MARKETING -->
+<section>
+  <h2>6. Marketing & Launch Cost (Optional but Recommended)</h2>
+  <table>
+    <tr><th>Activity</th><th>Details</th><th>Cost (INR)</th></tr>
+    <tr><td>Branding + Logo</td><td>Professional identity</td><td class="cost">₹15,000 – ₹40,000</td></tr>
+    <tr><td>ASO (App Store Optimization)</td><td>Keywords, screenshots</td><td class="cost">₹20,000</td></tr>
+    <tr><td>Google + Facebook Ads</td><td>First 3 months</td><td class="cost">₹1,00,000 – ₹5,00,000</td></tr>
+    <tr><td>Influencer Marketing</td><td>Astrology niche</td><td class="cost">₹50,000 – ₹2,00,000</td></tr>
+    <tr><td>SEO + Content</td><td>Blog, articles</td><td class="cost">₹25,000/month</td></tr>
+  </table>
+</section>
+
+<!-- 7. TECH STACK -->
+<section>
+  <h2>7. Recommended Tech Stack</h2>
+  <table>
+    <tr><th>Layer</th><th>Technology</th></tr>
+    <tr><td>Mobile App (User + Astrologer)</td><td>Flutter (Android + iOS single codebase)</td></tr>
+    <tr><td>Backend</td><td>Node.js + Express.js</td></tr>
+    <tr><td>Database</td><td>MongoDB + Redis (cache)</td></tr>
+    <tr><td>Real-time Chat</td><td>Socket.io / Firebase Firestore</td></tr>
+    <tr><td>Voice / Video Call</td><td>Agora.io SDK</td></tr>
+    <tr><td>Push Notifications</td><td>Firebase Cloud Messaging (FCM)</td></tr>
+    <tr><td>Payment Gateway</td><td>Razorpay, Paytm, UPI</td></tr>
+    <tr><td>Hosting</td><td>AWS EC2 / DigitalOcean</td></tr>
+    <tr><td>Admin Panel</td><td>React.js + Tailwind</td></tr>
+    <tr><td>Storage</td><td>AWS S3 (images, KYC docs)</td></tr>
+  </table>
+</section>
+
+<!-- 8. FINAL BUDGET -->
+<section>
+  <h2>8. Final Budget Snapshot</h2>
+  <div class="grid">
+    <div class="card"><h4>MVP (Basic Version)</h4><div class="num">₹6 – 8 Lakh</div><p style="font-size:12px;margin-top:6px;">Chat only, 1 app, basic wallet</p></div>
+    <div class="card"><h4>Standard Astrotalk Clone</h4><div class="num">₹11 – 15 Lakh</div><p style="font-size:12px;margin-top:6px;">Chat + Call + Video + Kundli</p></div>
+    <div class="card"><h4>Premium / Scalable</h4><div class="num">₹20 – 35 Lakh</div><p style="font-size:12px;margin-top:6px;">AI matching, live streaming, multi-language, top agency</p></div>
+  </div>
+
+  <div class="note">
+    <b>💡 Pro Tip:</b> Pehle MVP launch karo (₹6–8L), user feedback lo, phir advanced features add karo. Ye sabse safe strategy hai — Astrotalk ne bhi 2017 me isi tarah shuru kiya tha.
+  </div>
+</section>
+
+<footer>
+  Prepared for internal use | All figures indicative — final quote depends on exact SOW, team location & timeline<br>
+  © 2026 – Astrotalk Clone Cost Estimation Sheet
+</footer>
+
+</div>
+</body>
+</html>
